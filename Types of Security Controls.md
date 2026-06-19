@@ -65,7 +65,22 @@ These controls include:
 
 ***
 
-Each category of security controls plays a vital role in an organization's overall security framework. A successful security program does not rely on a single type of control but instead layers them together to create a defense-in-depth approach. Whether it is firewall blocking malicious traffic, an administrator enforcing security policies, employees following secure practices, or locked doors preventing unauthorized access, every control contributes to a cohesive and resilient security posture.
+# Control Types
+
+Security controls are classified not only by their function but also by thier purpose in mitigating risks. Contorl types define how a specific security measure interacts with threats, whether by preventing them outright, detecting them, responding to incidents, or compensating for other weaknesses.
+
+A well-structured security framework utilizes multiple control types to create a comprehensive defense strategy. Each type serves a unique funciton, forming a layered approach that minimizes vulnerabilities and enhances an organization's resilience.
 
 ***
-# Control Types
+
+### Preventive
+
+### Deterent
+
+### Detective
+
+### Corrective
+
+### Compensating
+
+### Directive
