@@ -2,6 +2,8 @@
 
 Security controls are the backbone of a strong cybersecurity strategy, acting as the defensive mechanisms that protect systems, networks, and data from threats. These controls are categorized into different types based on their function and application within an organization. Each category serves a unique role, and when combined effectively, they create a robust security posture capable of mitigating diverse threats.
 
+***
+
 ### Technical
 
 > [!IMPORTANT]
@@ -16,6 +18,7 @@ These controls include:
 
 By leveraging software and hardware solutions, technical controls provide automated defenses against cyber threats, reducing the need for human intervention. However, they <ins>are only as effective as their configuration and maintenance, requiring regular updates and monitoring to ensure they remain resilient evolving attacks</ins>.
 
+***
 ### Managerial
 
 > [!IMPORTANT]
@@ -31,6 +34,7 @@ These controls include:
 
 While technical controls may act as the shield, managerial controls define when and how that shield should be deplyed. <ins>Without strong managerial oversight, even the most advanced security technologies can be rendered ineffective due to poor implementation or lack of enforcement</ins>.
 
+***
 ### Operational
 
 > [!IMPORTANT]
@@ -44,4 +48,24 @@ These controls includes:
 
 Unlike technical controls, which rely on automation, <ins>operational controls require human interaction and oversight</ins>. A well-trained workface is crucial component of operational security since even the best technology cannot compensate for human error. Regular training and consistent security procedures help ensure that personnel are equipped to recognize and respond to security threats effectively.
 
+***
 ### Physical
+
+> [!IMPORTANT]
+> Serve as the first line of defense by protecting the tangible assets of an organization.
+
+These controls include:
+
+- **Surveillance cameras**
+- **Security guards**
+- **Access badges**
+- **Biometric scanners**
+
+<ins>While cybersecurity often emphasize digital protection, physical access to server or workstations can lead to significant breaches</ins>. A well-rounded security strategy integrates physical contorls with technical and administrative measures to provide complete coverage against potential threats.
+
+***
+
+Each category of security controls plays a vital role in an organization's overall security framework. A successful security program does not rely on a single type of control but instead layers them together to create a defense-in-depth approach. Whether it is firewall blocking malicious traffic, an administrator enforcing security policies, employees following secure practices, or locked doors preventing unauthorized access, every control contributes to a cohesive and resilient security posture.
+
+***
+# Control Types
