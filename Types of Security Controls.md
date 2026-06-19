@@ -24,6 +24,7 @@ By leveraging software and hardware solutions, technical controls provide automa
 > These controls help establish <ins>governance and accountability</ins>.
 
 These controls include:
+
 - **Risk Assessments**
 - **Security Training**
 - **Compliance Audit**
@@ -32,4 +33,15 @@ While technical controls may act as the shield, managerial controls define when 
 
 ### Operational
 
-### Organizational 
+> [!IMPORTANT]
+> Focus on day-to-day activities and processes that maintain security.
+
+These controls includes:
+
+- **Security awareness training**
+- **Incident response plainning**
+- **Access reviews**
+
+Unlike technical controls, which rely on automation, <ins>operational controls require human interaction and oversight</ins>. A well-trained workface is crucial component of operational security since even the best technology cannot compensate for human error. Regular training and consistent security procedures help ensure that personnel are equipped to recognize and respond to security threats effectively.
+
+### Physical
