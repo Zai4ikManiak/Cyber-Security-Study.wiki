@@ -18,6 +18,18 @@ By leveraging software and hardware solutions, technical controls provide automa
 
 ### Managerial
 
+> [!IMPORTANT]
+> Sometimes referred to as *Administrative Controls*, provide the policies, procedures, and guidelines that define an organizations' security framework.
+>
+> These controls help establish <ins>governance and accountability</ins>.
+
+These controls include:
+- **Risk Assessments**
+- **Security Training**
+- **Compliance Audit**
+
+While technical controls may act as the shield, managerial controls define when and how that shield should be deplyed. <ins>Without strong managerial oversight, even the most advanced security technologies can be rendered ineffective due to poor implementation or lack of enforcement</ins>.
+
 ### Operational
 
 ### Organizational 
