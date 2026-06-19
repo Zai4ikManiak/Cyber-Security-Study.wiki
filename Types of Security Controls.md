@@ -9,10 +9,10 @@ Security controls are the backbone of a strong cybersecurity strategy, acting as
 
 These controls include:
 
-- firewalls, 
-- intrusion detection and prevention systems, 
-- encryption,
-- MFA. 
+- **Firewalls**
+- **Intrusion Detection and Prevention Systems**
+- **Encryption**
+- **MFA** 
 
 By leveraging software and hardware solutions, technical controls provide automated defenses against cyber threats, reducing the need for human intervention. However, they are only as effective as their configuration and maintenance, requiring regular updates and monitoring to ensure they remain resilient evolving attacks.
 
