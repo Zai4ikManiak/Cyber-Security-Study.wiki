@@ -8,6 +8,7 @@ Security controls are the backbone of a strong cybersecurity strategy, acting as
 > Controls focus on the technology used to protect information systems and enforce security policies.
 
 These controls include:
+
     - firewalls, 
     - intrusion detection and prevention systems, 
     - encryption,
