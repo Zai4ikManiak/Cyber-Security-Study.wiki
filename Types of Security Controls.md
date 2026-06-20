@@ -8,7 +8,8 @@ Security controls are the backbone of a strong cybersecurity strategy, acting as
 | :---: | :--- | :--- |
 | Preventive | Designed to stop security incidents before they occur.<br><br> While preventing controls are essential, they are not foolproof; they must be supported by other controls to address potential gaps and evolving threats. | - **Firewalls**<br> - **Access Contorls Lists (ACLs)**<br> - **Encryption**<br> - **Security awareness training** |
 | Detective | Identify and alert security teams to suspicious activities or security breaches.<br><br> Detective controls do not prevent an incident from happening, but they provide critical visibility into potential threats, enabling swift response actions | - **Intrusion Detection Systems (IDS)**<br> - **Security Information and Event Management (SEIM) solutions**<br> - **Audit logs**<br> - **Security monitoring tools** |
-| Corrective | Focus on responding to security incidents and mitigating their imapct.<br><br> When a security event occurs, corrective controls aim to restore normal operations as quickly as possible while minimizing data loss and disruption | - **Incident response plans**<br> - **Backup and recovery procedures**<br> - **Patch management** |
+| Corrective | Restores systems after an incident.<br><br> When a security event occurs, corrective controls aim to restore normal operations as quickly as possible while minimizing data loss and disruption | - **Incident response plans**<br> - **Backup and recovery procedures**<br> - **Patch management** |
+| Compensating | Provides alternatives when primary controls are infeasible.<br><br>While compensating controls are not ideal replacement for primary security measures, they help reduce risks when other options are unavailable. | - **Legacy systems via firewall** |
 
 ### Technical
 
@@ -92,15 +93,6 @@ These controls include:
 - **Legal disclaimers**
 
 Those controls work by creating an environment where the consequences of an attack are made clear to potential threat actors. <ins>While deterrent conrols do not stop an attack on their own, they can make a target less attractive by increasing the perceived risk of detection or punishment</ins>.
-
-***
-
-### Compensating
-
-> [!IMPORTANT]
-> Provide an alternative security measures when a primary control is not feasible or effective.
-
-While compensating controls are not ideal replacement for primary security measures, they help reduce risks when other options are unavailable.
 
 ***
 
