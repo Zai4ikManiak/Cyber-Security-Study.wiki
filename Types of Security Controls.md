@@ -4,6 +4,10 @@ Security controls are the backbone of a strong cybersecurity strategy, acting as
 
 ***
 
+| Control Types | Description | Examples |
+| :---: | :--- | :--- |
+| Preventive | Designed to stop security incidents before they occur. | - Firewalls<\br> - Access Contorls Lists (ACLs) |
+
 ### Technical
 
 > [!IMPORTANT]
