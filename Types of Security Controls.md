@@ -75,12 +75,88 @@ A well-structured security framework utilizes multiple control types to create a
 
 ### Preventive
 
+> [!IMPORTANT]
+> Are designed to stop security incidents begore they occur.
+
+These controls include:
+
+- **Firewalls**
+- **Access Control Lists (ACLs)**
+- **Encryption**
+- **Security awareness training**
+
+The goal is to reduce the attack surface and limit an attacker's ability to exploit vulnerabilities. <ins>While preventing controls are essential, they are not foolproof; they must be supported by other controls to address potential gaps and evolving threats</ins>.
+
+***
+
 ### Deterent
+
+> [!IMPORTANT]
+> Function by discouraging malicious activity rather than directly preventing it.
+
+These controls include:
+
+- **Security policies**
+- **Warning banners**
+- **Security cammeras**
+- **Legal disclaimers**
+
+Those controls work by creating an environment where the consequences of an attack are made clear to potential threat actors. <ins>While deterrent conrols do not stop an attack on their own, they can make a target less attractive by increasing the perceived risk of detection or punishment</ins>.
+
+***
 
 ### Detective
 
+> [!IMPORTANT]
+> Identify and alert security teams to suspicious activities or security breaches.
+
+These controls include:
+
+- **Intrusion Detection Systems (IDS)**
+- **Security Information and Event Management (SEIM)**
+- **Audit logs**
+- **Security monitoring tools**
+
+<ins>Detective controls do not prevent an incident from happening, but they provide critical visibility into potential threats, enabling swift response actions</ins>. Without effective detective controls, organizations may remain unaware of an attack until significant damage has been done.
+
+***
+
 ### Corrective
+
+> [!IMPORTANT]
+> Focus on responding to security incidents and mitigating their imapct.
+
+These contorls include:
+
+- **Incident repsonse plans**
+- **Backup and recovery procedures**
+- **Pathc managemnt**
+
+<ins>When a security event occurs, corrective controls aim to restore normal operations as quickly as possible while minimizing data loss and disruption</ins>. Effective corrective measures are critical in reducing downtime and ensuring business continuity.
+
+***
 
 ### Compensating
 
+> [!IMPORTANT]
+> Provide an alternative security measures when a primary control is not feasible or effective.
+
+While compensating controls are not ideal replacement for primary security measures, they help reduce risks when other options are unavailable.
+
+***
+
 ### Directive
+
+> Establish security expectations and ensure compliance with security policies.
+
+These controls include:
+
+- **Security training programs**
+- **Acceptable use policies**
+- **Mandatory guidelines for handling sensitive information**
+
+Directive controls play a foundational role in shaping an organization's security culture by providing clear instructions and expectations for employees and stakeholders. When properly implemented, these controls reinforce best practices and help ensure consistent behavior.
+
+***
+
+A robust security strategy incorporates multiple control types to address various attack vectors and organizational needs. No single control type can provide complete protection on its own. By layering preventive, deterrent, detective, corrective, compensating, and directive contorls, organizatinos can create a resilient security posture that minimizes risk, enhances threat detection, and ensures effective response capabilities.
