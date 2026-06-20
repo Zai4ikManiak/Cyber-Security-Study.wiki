@@ -147,6 +147,7 @@ While compensating controls are not ideal replacement for primary security measu
 
 ### Directive
 
+> [!IMPORTANT]
 > Establish security expectations and ensure compliance with security policies.
 
 These controls include:
