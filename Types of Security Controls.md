@@ -6,7 +6,7 @@ Security controls are the backbone of a strong cybersecurity strategy, acting as
 
 | Control Types | Description | Examples |
 | :---: | :--- | :--- |
-| Preventive | Designed to stop security incidents before they occur. | - Firewalls<br> - Access Contorls Lists (ACLs) |
+| Preventive | Designed to stop security incidents before they occur.<br><br> While preventing controls are essential, they are not foolproof; they must be supported by other controls to address potential gaps and evolving threats. | - Firewalls<br> - Access Contorls Lists (ACLs)<br> - Encryption<br> - Security awareness training |
 
 ### Technical
 
@@ -74,22 +74,6 @@ These controls include:
 Security controls are classified not only by their function but also by thier purpose in mitigating risks. Contorl types define how a specific security measure interacts with threats, whether by preventing them outright, detecting them, responding to incidents, or compensating for other weaknesses.
 
 A well-structured security framework utilizes multiple control types to create a comprehensive defense strategy. Each type serves a unique funciton, forming a layered approach that minimizes vulnerabilities and enhances an organization's resilience.
-
-***
-
-### Preventive
-
-> [!IMPORTANT]
-> Are designed to stop security incidents begore they occur.
-
-These controls include:
-
-- **Firewalls**
-- **Access Control Lists (ACLs)**
-- **Encryption**
-- **Security awareness training**
-
-The goal is to reduce the attack surface and limit an attacker's ability to exploit vulnerabilities. <ins>While preventing controls are essential, they are not foolproof; they must be supported by other controls to address potential gaps and evolving threats</ins>.
 
 ***
 
