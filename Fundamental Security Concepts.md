@@ -20,7 +20,7 @@ Cybercriminals target weak confidentiality controls through tactics such as:
 > [!IMPORTANT]
 > Integrity focuses on maintaining the accuracy and trustworthiness of data.
 
-This principle is is enforced through:
+This principle is enforced through:
 
 - Hashing
 - Digital signatures
@@ -36,6 +36,17 @@ Redundancy failover systems, and distributed denial-of-service (DDoS) protection
 
 ***
 ## Non-repudiation
+
+> [!IMPORTANT]
+> Prevents individuals from denying their actions, ensuring accountabiliy in digital transactions and communications.
+
+This principle includes:
+
+- Digital signatures
+- Cryptographic hashing
+- Logging mechanisms
+
+Without non-repudiation, disputes over transactions, document authenticity, or data modifications would be difficult to resolve.
 
 ***
 ## Authentication, Authorization, and Accounting
