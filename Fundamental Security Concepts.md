@@ -93,6 +93,18 @@ This includes:
 ***
 ## Gap Analysis
 
+> [!IMPORTANT]
+> Is a strategic process used to identify weaknesses in an organization's security posture by comparing its current state to a desired security framework or standard.
+
+This evaluation helps uncover deficiencies in policies, controls, and procedures, allowing organizations to prioritize improvements and allocate resources effectively.
+
+By assesing gaps against industry standards like:
+
+- **The National Institute of Standards and Technology (NIST)**
+- **Cybersecurity Framework (CSF)**
+- **International Organization for Standardization (ISO) 27001**
+- **Center of Internet Security (CIS) Controls**
+
 ***
 ## Zero Trust
 
