@@ -58,7 +58,13 @@ flowchart LR
     - Log collector
     - Malware detection
     - System inventory" }
-    N2@{ shape: rounded, label: "**Agent Daemon**" }
+
+    N2@{ shape: rounded, label: "**Agent Daemon**<br>
+    - Data encryption
+    - Modules management
+    - Remote configuration
+    - Server authentication" }
+
     N3@{ shape: rounded, label: "Data Flow Control" }
 
     subgraph ide1 ["Endpoint Security Agent"]
