@@ -46,8 +46,10 @@ Used to manage Wazuz configuration and to monitor its status.
 ---
 title:
 ---
-classDiagram
-    Agent Modules <|-- Data Flow Control
-    Agent Daemon <|-- Data Flow Control
+flowchart LR
+
+    subgraph ide1 [Endpoint Security Agent]
+    Agent Modules o--o Data Flow Control
+    Agent Daemon o--o Data Flow Control
 
 ```
