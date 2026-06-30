@@ -47,7 +47,7 @@ Used to manage Wazuz configuration and to monitor its status.
 title:
 ---
 classDiagram
-    Agent Modules *|-- Data Flow Control
-    Agent Daemon *|-- Data Flow Control
+    Agent Modules <|-- Data Flow Control
+    Agent Daemon <|-- Data Flow Control
 
 ```
