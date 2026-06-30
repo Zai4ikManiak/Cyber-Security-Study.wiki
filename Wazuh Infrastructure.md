@@ -49,7 +49,7 @@ title:
 flowchart LR
     c1-->a2
     subgraph ide1 [one]
-    a1-->a2
+    a1 o--o a2
     end
 
 ```
