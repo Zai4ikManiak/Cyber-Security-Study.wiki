@@ -49,6 +49,7 @@ title:
 flowchart LR
     
     N1@{ shape: rounded, label: "**Agent Modules**
+
     - Active response
     - Command execution
     - Configuration Assessment
