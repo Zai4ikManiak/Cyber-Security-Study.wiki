@@ -47,8 +47,7 @@ Used to manage Wazuz configuration and to monitor its status.
 title:
 ---
 flowchart LR
-    c1-->a2
-    subgraph ide1 [one]
+    subgraph ide1 ["Endpoint Security Agent"]
     a1 o--o a2
     end
 
