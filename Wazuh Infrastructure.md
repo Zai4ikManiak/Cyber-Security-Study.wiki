@@ -45,6 +45,6 @@ Used to manage Wazuz configuration and to monitor its status.
 ```mermaid
 ---
 
-    A -> B
+    Class01 <|-- Data Flow Control
 
 ```
