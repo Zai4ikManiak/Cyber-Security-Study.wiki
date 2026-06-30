@@ -47,8 +47,9 @@ Used to manage Wazuz configuration and to monitor its status.
 title:
 ---
 flowchart LR
-    subgraph ide1 [Endpoint Security Agent]
-    Agent Modules o--o Data Flow Control
-    Agent Daemon o--o Data Flow Control
+    c1-->a2
+    subgraph ide1 [one]
+    a1-->a2
+    end
 
 ```
