@@ -1,7 +1,7 @@
 ## Confidentiality, Integrity, and Availability
 
 > [!IMPORTANT]
-> Confidentiality ensures that information is accessible only to those with the proper authorization.
+> **Confidentiality** ensures that information is accessible only to those with the proper authorization.
 
 This principle is enforced through:
 
@@ -11,14 +11,14 @@ This principle is enforced through:
 
 Cybercriminals target weak confidentiality controls through tactics such as:
 
--  Phishing
+- Phishing
 - Credential theft
 - Unauthorized access attempts
 
 ***
 
 > [!IMPORTANT]
-> Integrity focuses on maintaining the accuracy and trustworthiness of data.
+> **Integrity** focuses on maintaining the accuracy and trustworthiness of data.
 
 This principle is enforced through:
 
@@ -29,7 +29,7 @@ This principle is enforced through:
 ***
 
 > [!IMPORTANT]
-> Availability ensures that authorized users can access information and resources when needed.
+> **Availability** ensures that authorized users can access information and resources when needed.
 
 Downtime caused by cyberattacks, system failures, or natural disasters can severly impact business operations.
 Redundancy failover systems, and distributed denial-of-service (DDoS) protection are key strategies for maintaining availability.
@@ -40,7 +40,7 @@ Redundancy failover systems, and distributed denial-of-service (DDoS) protection
 > [!IMPORTANT]
 > Prevents individuals from denying their actions, ensuring accountabiliy in digital transactions and communications.
 
-This principle includes:
+This includes:
 
 - Digital signatures
 - Cryptographic hashing
@@ -50,6 +50,45 @@ Without non-repudiation, disputes over transactions, document authenticity, or d
 
 ***
 ## Authentication, Authorization, and Accounting
+
+> [!IMPORTANT]
+> **Authenticating people** ensures that the users who are accessing a specific system are who they claim to be.
+
+This includes:
+
+- Passwords
+- PINs
+- Smart cards
+- Authentication apps
+- Biometrics
+- Fingerprints
+- Facial recognition
+
+MFA (Multi-Factor Authentication) strengthens authentication by requiring multiple factors, reducing the risk of unauthorized access due to stolen credentials.
+
+***
+
+> [!IMPORTANT]
+> **Authenticating systems** ensures that devices, applications, and services communicating within a network are legitimate.
+
+This includes:
+
+- Certificates
+- Mutual authentication
+- Secure protocols (like TLS)
+
+Without proper system authentication, attackers can launch Man-In-The-Middle (MITM) attacks and spoof trusted devies or they infiltrate the networks by posing as legitimate systems.
+
+***
+
+> [!IMPORTANT]
+> **Authorization models** determine what authenticated users and systems are allowed to do within a network or application.
+
+This includes:
+
+- **RBAC (Role-Based Access Control)** - assigns permissions based on job roles.
+- **ABAC (Attribute-Based Access Control)** - evaluates attributes like location, time, or device type before granting access.
+- **PoLP (Principle of least Privilege)** - ensures users and systems only have the minimum access necessary, reducing the attack surface and preventing unauthorized actions.
 
 ***
 ## Gap Analysis
