@@ -72,4 +72,10 @@ flowchart LR
     N2 o--o N3
     end
 
+    subgraph ide2 ["Central Components"]
+        subgraph ide3 ["Wazuh **Server**"]
+            N4 o--o N5
+        end
+    end
+
 ```
