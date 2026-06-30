@@ -48,8 +48,17 @@ title:
 ---
 flowchart LR
     
-    N1@{ shape: rounded, label: "Agent Modules" }
-    N2@{ shape: rounded, label: "Agent Daemon" }
+    N1@{ shape: rounded, label: "**Agent Modules**
+    - Active response
+    - Command execution
+    - Configuration Assessment
+    - Container security
+    - Cloud security
+    - File integrity monitoring
+    - Log collector
+    - Malware detection
+    - System inventory" }
+    N2@{ shape: rounded, label: "**Agent Daemon**" }
     N3@{ shape: rounded, label: "Data Flow Control" }
 
     subgraph ide1 ["Endpoint Security Agent"]
