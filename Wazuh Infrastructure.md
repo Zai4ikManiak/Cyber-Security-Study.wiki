@@ -43,6 +43,9 @@ Used to manage Wazuz configuration and to monitor its status.
 ### Wazuh Components Diagram
 
 ```mermaid
+---
+
+---
 
     Class01 <|-- Data Flow Control
 
