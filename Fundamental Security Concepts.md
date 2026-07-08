@@ -108,6 +108,42 @@ By assesing gaps against industry standards like:
 ***
 ## Zero Trust
 
+> [!IMPORTANT]
+> This security mmodel operates on the principle of <ins>"never trust, always verify"</ins>, requiring continious authentication and strict controls for all users, devices, and applications.
+
+Unlike traditional perimeter-based security, which assumes everything inside the network is trusted, Zero Trust eliminates implicit trust and enforces verification at every level. By focusing on identity, device posture, and real-time access policies, Zero Trust minimizes the risk of unauthorized access and lateral movement within a network.
+
+### Adaptive Identity
+
+Plays a crucial role in this framework by continiously verifying user and device attributes before granting access. Instead of relying on static credentials, adaptive identity incorporates factors such as behavior analysis, risk scoring, and device health to dynamically adjust access permissions. This approach reduces reliance on passwords alone and strengthens authentication against evolving threats.
+
+### Threat scope reductio
+
+It limits the exposure of critical resources by segmenting access based on identity, context, and security posture. **Microsegmentation**, least privilege access, and just-in-time permissions ensure that users and devices only have access to what is necessary. By restricting lateral movement, organizations can contain breaches and prevent attackers from escalating their access within the environment.
+
+### Policiy-driven access control
+
+Ensure access decisions are based on predefined security policies rather than broad trust assumptions. Before granting access, these policies evalute multiple factors, such as user roles, device status, geolocation, and risk levels. Dynamic access enforcement helps organizations respond to threats in real time by adjusting permissions based on evolving risk conditions.
+
+> [!NOTE]
+> The ***Policy Administrator*** acts as the enforcement mechanism in a Zero Trust architecture by applying and managing security policies across all access requests. It ensures that authentication, authorization, and compliance requirements are met before allowing users or devices to interact with protected resources. By automating policy enforcement, organizations can reduce administrative overhead while maintaining strict security controls.
+
+> [!NOTE]
+> The ***Policy Engine*** is the decisions-making component that evaluates and determines whether an access request should be approved or denied. It considers various inputs, including identity assessments. By continiously analyzing access requests and adjusting permissions accordingly, the Policy Engine strengthens Zero Trust security by preventing unauthorized access and reducing the attack surface.
+
+> [!NOTE]
+> The ***Poiciy Enforcement Point (PEP)*** is the mechanism responsible for executing Zero Trust security policies at the data level. Acting as a gatekeeper, the PEP evaluates access requests in real time, ensuring that all interactions comply with defined security rules. Whether verifying encryption, monitoring file transfer, or enforcing least privilege access, the PEP ensures that security policies are applied consistently. By placing enforcement mechanisms close to the data, organizations can prevent unauthorized access and maintain tight control over sensitive information.
+
+### Data Plane
+
+In a Zero Trust architecture focuses on the movement, access, and security of data across, ensuring that every request is validated before access is granted. Unlike traditional models where networks are segmented into trusted and untrusted zones, Zero Trust eliminates implicit trust and enforces strict verification at every layer. This ensures that data remains secure, regardless of its location, and that access is continiously evaluated based on dynamic risk conditions.
+
+The ***subject/system*** model in the data plane ensures that access is controlled based on user identities, devices, and applications. A subject can be a user, device, or services requesting access, while the system represents the resource being accessed. Zero Trust policies enforce authentication and authorization at every interaction, ensuring that subjects are continiously validated before being granted permissions. This model prevents unauthorized access and ensures that only legitimate, verified entities interact with sensitive data.
+
+### Implicit trust zones
+
+Are a common weakness in legacy security models, are removed in Zero Trust to prevent attackers from exploiting preapproved access paths. Traditional networks often assume that internal traffic is safe, leading to vulnerabilities when attackers gain initial foothold. By eliminating these trusted zones, Zero Trust ensures that every data request is scrutinized, regardless of its source or destination. This approach significantly reduces the attack surface and prevents unauthorized lateral movement.
+
 ***
 ## Physical Security
 
