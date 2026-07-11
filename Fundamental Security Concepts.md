@@ -147,6 +147,39 @@ Are a common weakness in legacy security models, are removed in Zero Trust to pr
 ***
 ## Physical Security
 
+> [!NOTE]
+> **Bollards** are study, short posts placed in strategic locations to prevent unauthorized vehicle access to restricted areas. These physical barriers protect building, pedestrian zones, and critical infrastructure from vehicle-based threats, such as ramming attacks or accidental colisions. Bollards come in various forms, including fixed, removable, and retractable designs, allowing organizations to adapt security based on threat levels and operational needs.
+
+> [!NOTE]
+> An **Access Control Vestibule**, commonly known as a mantrap, is a small, enclosed space with two interlocking door designed to regulate entry. This security measure requires individuals to authenticate their identity before gaining access to sensitive areas, preventing tailgating and unauthorized entry. Some vestibules include additional verification methods, such as biometric scanners or badge readers, to enforce strict access controls.
+
+> [!NOTE]
+> **Fencing** serves as a fundamental perimeter security measure, creating a physical boundary to deter intruders and unauthorized access. High-security fencing often incorporates features like anti-climb designs, razor wire, and intrusion detection sensors to enhance protection. While fencing alone may not stop determine attackers, it serves as a crucial first line of defense by increasing the effort and time required to breach a secured area.
+
+> [!NOTE]
+> **Video surveillance** is an essential component of physical security, providing real-time monitoring and recorded evidence of security events. Modern surveillance systems use high-definition cameras, motion detection, and artificial intelligence-based analytics to enhance threat detection and response. Proper placement and continious monitoring of surveillance feeds help security teams identify suspicious activity, deter potential threats, and support investigations in case of security incidents.
+
+> [!NOTE]
+> A **Security Guard** provides a human element to physical security, offering situational awareness and immediate response capabilities that automated systems cannot match. Guards deter unauthorized access, perform identity verification, and intervene during security incidents. Well-trained security personnel can adapt to dynamic threats, enforce policies, and coordinate with law enforcement when necessary, making them a crucial layer of protection.
+
+> [!NOTE]
+> An **Access Badge** is a credential used to authenticate an individual's authorization to enter restricted areas within a facility. These badges often include embedded RFID chips, magnetic stripes, or biometric integration to enhance security and prevent counterfeiting. Access control systems log each badge scan, creating an audit trail that helps monitor movement and identify unauthorized access attempts.
+
+> [!NOTE]
+> **Lighting** plays a crucial role in deterring criminal activity security by detecting unauthorized movement or environmental changes. These devices are often integrated with alarm systems, surveillance, and access controls to enhance security monitoring. Different types of sensors provide various detection capabilities, ensuring that security measures remain adaptive and effective against multiple intrusion methods.
+
+> [!NOTE]
+> **Sensors** play a crucial role in modern physical security by detecting unauthorized movement or environmental changes. These devices are often integrated with alarm systems, surveillance, and access controls to enhance security monitoring. Different types of sensors provide various detection capabilities, ensuring that security measures remain adaptive and effective against multiple instrusion methods.
+
+> [!NOTE]
+> **Infrared** sensors detect changes in weight of force applied to surface, making them effective for securing floors, entryways, and restricted areas. These sensors can trigger alarms when someone steps on a monitored area, helping to detect intrusions in locations where traditional motion sensors may not be effective. Pressure-based detection is commonly used in vaults and safes and underneath sensitive equipment to monitor unauthorized access.
+
+> [!NOTE]
+> **Microwave** sensors emit radio waves that detect movement by measuring the frequency shifts caused by object or individuals moving within their range. These sensors are highly effective in large, open areas and can penetrate certain materials, making them useful for securing walls, glass partitions, and nonvisible zones. However, because they cover a broad detection range, they require careful calibration to minimize false alarms caused by environmental interference.
+
+> [!NOTE]
+> **Ultrasonic** sensors use high-frequency sound waves to detect motion by measuring the time it takes for sound waves to reflect off objects. These sensors ca detect subtle movements, making them useful in spaces where other sensors may struggle, such as rooms with irregular layouts. Because ultrasonic waves can be affected by airflow and temperature changes, they are often combined with other security measures and enhanced accuracy.
+
 ***
 ## Deception and Disruption Technology
 

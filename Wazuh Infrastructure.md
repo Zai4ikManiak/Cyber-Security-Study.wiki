@@ -30,6 +30,8 @@ Highly scalable, full-text search and analytics engine. This central component i
 
 Analyze data received by the agents. It processes it thourhg decoders and rules, using threat intelligence to look for well-known Indicators of Compromise (IOCs).
 
+It communicates with the Agents thorugh TCP port 1514 by default (this is configurable). The messages protocol uses AES encryption by default, with 128 bits per block and 256-bit keys. Blowfish encryption is optional.
+
 ***
 
 ### Wazuh Dashboard
