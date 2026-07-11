@@ -183,4 +183,16 @@ Are a common weakness in legacy security models, are removed in Zero Trust to pr
 ***
 ## Deception and Disruption Technology
 
+> [!NOTE]
+> A **honeypot** is a decoy system designed to lure attackers by mimicking real network resources while isolating them from critical infrastructure. By deploying honeypots, security teams can observe attack methods, gather intelligence, and detect unauthorized activity without exposing actual systems. These traps serve as an early warning systems, allowing organizations to refine their defense based on real-world attack patterns.
+
+> [!NOTE]
+> A **honeynet** is an advanced version of honeypot, consisting of multiple decoy systems designed to stimulate an entire network environment. This setup provides deeper insights into attack techniques, allowing security analysts to study how attackers move laterally within a network. Honeynets are particularly valuable in understanding sophisticated threats, such as <ins>Advanced Persistent Threats (APTs)</ins>, by capturing their <ins>Tactics, Techniques, and Procedures (TTPs)</ins>.
+
+> [!NOTE]
+> A **honeyfile** is a fake document or data file strategically placed to attact attackers and trigger alerts when accessed. These files often contain fictions but seemingly valuable information, such as fake credentials or sensitive records, to entice unauthorized users. When an attacker interacts with a honeyfile, security teams can immediately detect and respond to potential data breaches.
+
+> [!NOTE]
+> A **honeytoken** is a deceptive piece of data, such as fake username, API key, or database record embeddd within systems to detect unauthorized access. Unlike honeypots and honeynets, which focus on system-level deception, honeytokens serve as digital tripwires to catch attackers in the act. If a honeytoken is accessed or used, it signals that an intruder has breach security, providing an early detection mechanism for insider threats and external attacks.
+
 ***
