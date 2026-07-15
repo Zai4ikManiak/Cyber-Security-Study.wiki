@@ -19,5 +19,5 @@ Each document correlates a set of keys, field names, or properties with their co
 
 >[!NOTE]
 > An index is a collection of related documents. The documents stored in the Wazuh indexer are distributed across different containers known as <ins>shards</ins>.
-> </br>
+>
 > By distributing the documents across multiple shards and distributing those shards across various nodes, the Wazuh indexer can ensure redundancy. This protects the system against hardware failures and increase query capacity as nodes are added to a cluster.
