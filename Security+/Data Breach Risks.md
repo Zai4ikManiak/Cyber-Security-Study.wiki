@@ -21,6 +21,7 @@ The potentional impact of a security incident can be categorized using the same 
 
 - ### Financial Risk
     The risk of monetary damage of the organization as the result of a data breach.
+    ***
 - ### Reputational Risk
 - ### Strategic Risk
 - ### Operational Risk
