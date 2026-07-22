@@ -21,8 +21,11 @@ The potentional impact of a security incident can be categorized using the same 
 
 - ### Financial Risk
     The risk of monetary damage of the organization as the result of a data breach.
-    ***
 - ### Reputational Risk
+    Occur when the negative publicity surrounding a security breach cause the loss of goodwill among customers, employees, suppliers, and other stakeholders.
 - ### Strategic Risk
+    The risk that an organization will become less effective in meeting its major goals and objectives as a result of the breach.
 - ### Operational Risk
+    Risk to the organization's ability to carry out its day-to-day functions.
+    Operational and strategic risk are closely related, so it might be difficult to distinguish between them. Think about the difference in terms of the nature and degree of the impact on the organization. If a risk threatens the very existence of an organization or the ability of the organization to execute its business plans, that is a strategic risk, if the risk only causes inefficiency and delay within the organization, it fits better into the operational risk category.
 - ### Compliance Risk
