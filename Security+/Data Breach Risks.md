@@ -20,5 +20,8 @@ The impacts of a security incident may be wide-ranging, depending on the nature 
 The potentional impact of a security incident can be categorized using the same categories that business generally use to describe the risk:
 
 - ### Financial Risk
+    The risk of monetary damage of the organization as the result of a data breach.
 - ### Reputational Risk
-
+- ### Strategic Risk
+- ### Operational Risk
+- ### Compliance Risk
