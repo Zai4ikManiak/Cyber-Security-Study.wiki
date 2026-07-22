@@ -153,3 +153,9 @@ Wazuh uses the following index patterns to store this data:
 ***
 
 ## Creating Custom Index Pattern
+
+***
+
+# Installation && Requirements
+
+
