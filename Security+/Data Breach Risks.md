@@ -30,3 +30,6 @@ The potentional impact of a security incident can be categorized using the same 
     
     Operational and strategic risk are closely related, so it might be difficult to distinguish between them. Think about the difference in terms of the nature and degree of the impact on the organization. If a risk threatens the very existence of an organization or the ability of the organization to execute its business plans, that is a strategic risk, if the risk only causes inefficiency and delay within the organization, it fits better into the operational risk category.
 - ### Compliance Risk
+    Occurs when a security breach causes an organization to run afoul of legal regulatory requirements.
+
+The nature of those risks depends on the jurisdictions where the organization operates, the industry that the organization functions within, and the types of data that the organization handles.
