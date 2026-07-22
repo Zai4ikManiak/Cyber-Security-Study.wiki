@@ -5,6 +5,7 @@ Welcome to the Cyber-Security-Study wiki!
 ## Security+
 
 - [Cybersecurity Objectives](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Cybersecurity-Objectives)
+- [Data Breach Risks](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Data-Breach-Risks#financial-risk)
 
 ## Wazuh
 
