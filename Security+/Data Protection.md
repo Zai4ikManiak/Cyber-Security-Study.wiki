@@ -44,3 +44,33 @@ DLP systems have 2 mechanisms of action:
     where systems or administrators apply electronic tags to sensitive documents and then the DLP system can monitor systems and networks for unencrypted content containing those tags.
 
 ***
+# Data Minimization
+
+Data minimization techniques seek to reduce risk by reducing the amount of sensitive information that we maintain on a regular basis. The best way to achieve data minimization is to simply destroy data when it is not longer necessary to meet the original business purpose.
+
+If we cannot completely remove data from a dataset, we can transform it into a format where the original sensitive information is deidentified. The ***deidentification*** process removes the ability to link data back to an individual, reducing its sensitivity.
+
+An alternative to deidentifying data is transforming it into a format where the original information cannot be retrieved. This is a process called ***data obfuscation***, and we have several tools at our disposal to assist with it:
+
+- ***Hashing***
+    uses a hash function to transform a value in our dataset to a corresponding hash value.
+- ***Tokenization***
+    replaces sensitive values with unique identifier using a lookup table.
+- ***Masking***
+    partially redacts sensitive information by replacing some or all sensitive fields with blank characters.
+
+Although it is not possible to retrieve the original value directly from the hashed value, there is one major flaw to this approach. If someone has a list of possible values for a field, they can conduct something called a ***rainbow table attack***. In this attack, the attacker computes the hashes of those candidate values and then checks to see if those hashes exist in our data file.
+
+***
+# Access Restrictions
+
+Access restrictions are security measures that limit the ability of individuals or systems to access sensitive information or resources. 2 common types of access restrictions are ***geographical restrictions*** and ***permission restrictions***.
+
+***
+# Segmentation and Isolation
+
+Organizations may also limit the access to sensitive systems based on their network location. 
+
+***Segmentation*** places sensitive systems on separate networks where they may communicate with each other but have strict restrictions on their ability to communicate with systems on other networks.
+
+***Isolation*** goes a step further and completely cuts a system off from access to or from outside networks.
