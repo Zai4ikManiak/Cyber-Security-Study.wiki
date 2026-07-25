@@ -8,6 +8,7 @@ Welcome to the Cyber-Security-Study wiki!
 - [Data Breach Risks](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Data-Breach-Risks#financial-risk)
 - [Implementing Security Controls](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Implementing-Security-Controls)
 - [Data Protection](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Data-Protection)
+- [Exploring Cybersecurity Threats](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Exploring-Cybersecurity-Threats)
 
 ## Wazuh
 
