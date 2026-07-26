@@ -28,35 +28,31 @@ Cybersecurity threat actors differ significantly in their skills, capabilities, 
     | :--- | :--- | :--- |
     | Hacktivists use hacking to accomplish some activist goal. The defining characteristic of hacktivists is that they believe they are motivated by the greater good, even if their activity violates the law. | The skill levels of hacktivists vary widely.<br><br>Some cybersecurity researches believe that some hacktivists are employed as cybersecurity professionals as their "day job". | Their activist motivation means that measures that might deter other attackers will be less likely to deter a hacktivist. |
 - ### Organized Crime
+    | Description | Threats | Motivation |
+    | :--- | :--- | :--- |
+    | Organized crime appears in any case where there is money to be made, and cybercrime is no exception. | The common thread among these groups is motive and intent. | The motive is simply illegal financial gain. They simply want to generate as much illegal profit as they possibly can. |
+    
+    In their 2021 Internet Organized Crime Threat Assessment (IOCTA), the European Union Agency for Law Enforcement Cooperation (EUROPOL) found that organized crime groups were active in a variety of cybercrime categories, including the following:
 
-Organized crime appears in any case where there is money to be made, and cybercrime is no exception.
-
-The common thread among these groups is motive and intent. The motive is simply illegal financial gain. Organized criminal syndicates do not normally embrace political issues or cause, and they are not trying to demonstrate their skills. In fact, they would often prefer to remain in the shadows, drawing as little attention to themselves as possible. They simply want to generate as much illegal profit as they possibly can.
-
-In their 2021 Internet Organized Crime Threat Assessment (IOCTA), the European Union Agency for Law Enforcement Cooperation (EUROPOL) found that organized crime groups were active in a variety of cybercrime categories, including the following:
-
-- **Cyber-dependent crime** including:
-    - ransomware
-    - data compromise
-    - Distributed Denial-of-Service (DDoS)
-    - website defacement
-    - attacks against critical infrastructure
-- **Child sexual abuse material** including:
-    - child pornography
-    - abuse
-    - solicitation
-- **Online fraud**
-    - credit card fraud and business email compromises
-- **Dark web** including:
-    - sale of illegal goods and services
-- **Cross-cutting crime factors** including:
-    - social engineering
-    - money mules
-    - criminal abuse of cryptocurrencies
-
-Organized crime tends to have attackers who range from moderately skilled to highly skilled. It is rare for unskilled attackers to be involved in these crimes, and if they are, they tend to be caught rather quickly. The other defining factor is that organized crime groups tend to have more resources, both in termsof time and money, than do hacktivists or unskilled attackers.
-
-### Nation-State Attackers
+    - **Cyber-dependent crime** including:
+        - ransomware
+        - data compromise
+        - Distributed Denial-of-Service (DDoS)
+        - website defacement
+        - attacks against critical infrastructure
+    - **Child sexual abuse material** including:
+        - child pornography
+        - abuse
+        - solicitation
+    - **Online fraud**
+        - credit card fraud and business email compromises
+    - **Dark web** including:
+        - sale of illegal goods and services
+    - **Cross-cutting crime factors** including:
+        - social engineering
+        - money mules
+        - criminal abuse of cryptocurrencies
+- ### Nation-State Attackers
 
 In recent years, a great deal of attention has been given to nation-state attackers hacking into either foreign governments or corporations. The term ***Advanced Persistent Threats (APTs)*** describes a series of attacks that they first traced to sources connected to the Chinese military. In subsequent years, the security community discovered similar organizations linked to the government of virtually every technology advanced country.
 
