@@ -25,6 +25,7 @@ Cybersecurity threat actors differ significantly in their skills, capabilities, 
 - ### Hacktivists
     
     | Description | Threats | Motivation |
+    | :--- | :--- | :--- |
     | Hacktivists use hacking to accomplish some activist goal. The defining characteristic of hacktivists is that they believe they are motivated by the greater good, even if their activity violates the law. | The skill levels of hacktivists vary widely.<br><br>Some cybersecurity researches believe that some hacktivists are employed as cybersecurity professionals as their "day job". | Their activist motivation means that measures that might deter other attackers will be less likely to deter a hacktivist. |
 - ### Organized Crime
 
