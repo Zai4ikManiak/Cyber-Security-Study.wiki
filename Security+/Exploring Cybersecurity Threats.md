@@ -120,9 +120,26 @@ An **attack surface** is a system, application, or service that contains a vulne
     
     Social media may be used as a threat vector in similar ways. Attackers might directly target users on social media, or they might use social media in an effort to harvest information about users that may be used in another type of attack.
 - ### Wired Networks
+    Bold attackers may seek to gain direct access to an organization's wired network by physically entering the organization's facilities.
+    
+    Attackers who gain physical access to a facility may be able to find an unsecured computer terminal, network device, or other systems. Security professionals muse assume that an attacker who is able to physically touch a component will be able to compromise that device and use it for malicious purposes. 
 - ### Wireless Networks
+    Wireless networks offer an even easier path onto an organization's network. Attackers do not need to gain physical access to the network or your facilities if they are able to sit in the parking lot and access your organization's wireless network. Bluetooth-enabled devices may be configured without security settings that prevent unauthorized connections. Unsecured or poorly secured wireless networks pose a significant security risk.
 - ### Systems
+    Individual systems may also serve as threat vectors depending on how they are configured and the software installed on them. The OS configuration may expose open service ports that are not necessary to meet business needs or that allow the use of well-known default credentials that were never changed. Software installed on a system may contain known or undetected vulnerabilities. Organizations may be using legacy applications or systems that are not longer supported by their vendor. Any of these vulnerabilities could be used as a threat vector by an attacker seeking to gain a foothold on a system.
 - ### Files and Images
+    Individual files, including images, may also be threat vectors. An attacker may create a file that contains embedded malicious code and then trick a user into opening that file, activating the malware infection. These malicious files may be sent by email, stored on a file server, or placed in any other location where unsuspecting user might be tempted to open it.
 - ### Removable Devices
+    Attackers also commonly use removable media, such as USB drives, to spread malware and launch their attacks. An attacker might distribute inexpensive USB sticks in parking lots, airports, or other public areas, hoping that someone will find the device and plug it into their computer, curious to see what it contains. As soon as that happens, the device triggers a malware infection that silently compromises the finder's computer and places it under the control of the attacker.
 - ### Cloud
+    Cloud services can also be used by attack vendor. Attackers routinely scan popular cloud services for files with improper access controls, systems that have security flaws, or accidentally published API keys and passwords.
+    
+    Organizations must include the cloud services that they use as an important component of their security program.
+    
+    The vulnerabilities facing organizations operating in cloud environments bear similarities to those found in on-premises environments, but the controls often differ.
 - ### Supply Chain
+    Sophisticated attackers may attempt to interfere with an organization's IT supply chain, including hardware providers, software providers, and service providers. Attacking an organization's vendors and suppliers provides an indirect mechanism to attack organization itself.
+    
+    Attackers who infiltrate **managed service providers (MSPs)** may be able to use their access to the MSP network to leverage access that the MSP has to its customer's systems and networks.
+    
+    Other issues may also arise in the supply chain, particularly if a vendor fails to continue to support a system that the organization depends on, fails to provide required system integrations, or fails to provide adequate security for outsourced code development or data storage. Strong vendor management practices can identify these issues quickly as they arise and allow the organization to address the risks appropriately.
