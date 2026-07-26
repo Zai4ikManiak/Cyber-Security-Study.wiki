@@ -114,6 +114,11 @@ An **attack surface** is a system, application, or service that contains a vulne
 **Threat vectors** are means that threat actors use to obtain acess to the attack surfaces.
 
 - ### Message-Based Threat Vectors
+    Phishing messages, spam messages, and other email-borne attacks are simple ways to gain access to an organization's network. These attacks are easy to execute and can be launched against many users simultaneously. The benefit for the attacker is that they generally need to succeed only one time to launch a broader attack.
+    
+    Message-based attacks may also be carried out through other communication mechanisms, such as by sending text messages through **Short Message Service (SMS)** or **Instant Message (IM)** applications. Voice calls may also be used to conduct vishing (voice phishing) attacks.
+    
+    Social media may be used as a threat vector in similar ways. Attackers might directly target users on social media, or they might use social media in an effort to harvest information about users that may be used in another type of attack.
 - ### Wired Networks
 - ### Wireless Networks
 - ### Systems
