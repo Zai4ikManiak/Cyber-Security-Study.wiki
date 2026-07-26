@@ -19,7 +19,7 @@ Cybersecurity threat actors differ significantly in their skills, capabilities, 
 
     | Description | Threats | Motivation |
     | :--- | :--- | :--- |
-    | Often rely almost entirely on automated tools they download from the Internet. Have little knowledge of how their attacks actually work, and they are simply seeking out convenient targets of opportunity. | 1. Simplistic hacking tools are freely available on the Internet. If you're vulnerable to them, anyone can easily find tools to automate DoS attacks, create viruses, make a Trojan horse, or even distributed ransomware as a service. Personal techincal skills are no longer a barrier to attacking a network. </br></br> 2. Unskilled attackers are plentiful and unfocused in their network. | Trying to prove their skills. |
+    | Often rely almost entirely on automated tools they download from the Internet. Have little knowledge of how their attacks actually work, and they are simply seeking out convenient targets of opportunity. | 1. Simplistic hacking tools are freely available on the Internet. If you're vulnerable to them, anyone can easily find tools to automate DoS attacks, create viruses, make a Trojan horse, or even distributed ransomware as a service. Personal techincal skills are no longer a barrier to attacking a network. <\br><\br> 2. Unskilled attackers are plentiful and unfocused in their network. | Trying to prove their skills. |
 
 Fortunately, the number of unskilled attackers is often offset by their lack of skill and lack of resources. These individuals tend to be rather young, they work alone, and they have very few resources. And by resources, we mean time as well as money.
 
