@@ -22,16 +22,11 @@ Cybersecurity threat actors differ significantly in their skills, capabilities, 
     | Often rely almost entirely on automated tools they download from the Internet. Have little knowledge of how their attacks actually work, and they are simply seeking out convenient targets of opportunity. | 1. If you are vulnerable to simplistic hacking tools, that are freely available on the Internet. <br><br> 2. Unskilled attackers are plentiful and unfocused in their network. | Trying to prove their skills. |
     
     Fortunately, the number of unskilled attackers is often offset by their lack of skill and lack of resources. These individuals tend to be rather young, they work alone, and they have very few resources. And by resources, we mean time as well as money.
-
-### Hacktivists
-
-Hacktivists use hacking to accomplish some activist goal. The defining characteristic of hacktivists is that they believe they are motivated by the greater good, even if their activity violates the law.
-
-Their activist motivation means that measures that might deter other attackers will be less likely to deter a hacktivist.
-
-The skill levels of hacktivists vary widely. Some are only unskilled attackers, whereas others are quite skilled, having their craft over the years. In fact, some cybersecurity researches believe that some hacktivists are actually employed as cybersecurity professionals as their "day job" and perform hacktivist attacks in their spare time.
-
-### Organized Crime
+- ### Hacktivists
+    
+    | Description | Threats | Motivation |
+    | Hacktivists use hacking to accomplish some activist goal. The defining characteristic of hacktivists is that they believe they are motivated by the greater good, even if their activity violates the law. | The skill levels of hacktivists vary widely.<br><br>Some cybersecurity researches believe that some hacktivists are employed as cybersecurity professionals as their "day job". | Their activist motivation means that measures that might deter other attackers will be less likely to deter a hacktivist. |
+- ### Organized Crime
 
 Organized crime appears in any case where there is money to be made, and cybercrime is no exception.
 
