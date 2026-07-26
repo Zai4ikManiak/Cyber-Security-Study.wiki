@@ -64,16 +64,17 @@ Cybersecurity threat actors differ significantly in their skills, capabilities, 
     > 
     > Attacks that exploit these vulnerabilities are known as ***zero-day attacks***. Zero-day attack are particularly dangerous because they are unknown to product vendors, and therefore, no patches are available to correct them. APT actors who exploit zero-day vulnerabilities are often able to easily compromise their targets.
 - ### Insider Threat
+    
+    | Description | Threat | Motivation |
+    | :--- | :--- | :--- |
+    | Insider attacks occur when an employee, contractor, vendor, or other individual with authorized access to information and systems uses that access to wage an attack against the organization. | An insider might be of any skill level. They could be an unskilled attacker or very technically skilled.<br><br>Depending on the insider's job role, they might have significant access and knowledge. | Insiders may also have differing motivations behind their attacks. Some are motivated by certain activist goals, whereas others are motivated by financial gain. Still other may simply be upset that they were passed over for a promotion or slighted in some other manner.
+    
+    Behavioral assessments are a powerful tool in identifying insider attacks. Cybersecurity teams should work with human resources partners to identify insiders exhibiting unusual behavior and intervene before the situation escalates.
 
-Insider attacks occur when an employee, contractor, vendor, or other individual with authorized access to information and systems uses that access to wage an attack against the organization.
-
-An insider might be of any skill level. They could be an unskilled attacker or very technically skilled. Insiders may also have differing motivations behind their attacks. Some are motivated by certain activist goals, whereas others are motivated by financial gain. Still other may simply be upset that they were passed over for a promotion or slighted in some other manner.
-
-An insider will usually be working alone and have limited financial resources and time. However, the fact that they are insiders gives them an automatic advantage. They already have some access to the network and some level of knowledge. Depending on the insider's job role, they might have significant access and knowledge.
-
-Behavioral assessments are a powerful tool in identifying insider attacks. Cybersecurity teams should work with human resources partners to identify insiders exhibiting unusual behavior and intervene before the situation escalates.
-
-### Competitors
+    > Dedicated employees often seek to achieve their goals and objectives through whatever means allows them to do so. Sometimes, this involves purchasing technology services that are not approved by the organization.
+    >
+    > This phenomen is known as **shadow IT**. Shadow IT poses a risk to the organization because it puts sensitive information in the hands of vendors outside of the organization's control.
+- ### Competitors
 
 Competitors may engage in corporate espoinage designed to steal sensitive information from the organization and use it to their own business adventage. This may include theft of customer information, stealing property software, identifying confidential product development plans, or gaining access to any other information that would benefit the competitor.
 
