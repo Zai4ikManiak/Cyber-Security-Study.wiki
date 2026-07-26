@@ -58,15 +58,12 @@ Cybersecurity threat actors differ significantly in their skills, capabilities, 
     | :--- | :--- | :--- |
     | In recent years, a great deal of attention has been given to nation-state attackers hacking into either foreign governments or corporations. | The attacks tend to be characterized by highly skilled attackers with significant resources. A nation has the labor force, time, and money to finance ongoing, sophisticated attacks. | The motive can be political or economic.<br><br> In some cases, the attack is done for traditional espionage goals; to gather information about the target's defense capabilities.<br><br> In other cases, the attack might be targeting intellectual property or other economic assets. |
     
-    > [!NOTE]
-    >
     > The term ***Advanced Persistent Threats (APTs)*** describe a series of attacks that they first traced to source connected to the Chinase military.
     > 
     > APT attackers often conduct their own security vulnerability research in an attempt to discover vulnerabilities that are not known to other attackers or cybersecurity teams. After they uncover a vulnerability, they do not disclose it but rather store it in a vulnerability repository for later use.
     > 
     > Attacks that exploit these vulnerabilities are known as ***zero-day attacks***. Zero-day attack are particularly dangerous because they are unknown to product vendors, and therefore, no patches are available to correct them. APT actors who exploit zero-day vulnerabilities are often able to easily compromise their targets.
-
-### Insider Threat
+- ### Insider Threat
 
 Insider attacks occur when an employee, contractor, vendor, or other individual with authorized access to information and systems uses that access to wage an attack against the organization.
 
