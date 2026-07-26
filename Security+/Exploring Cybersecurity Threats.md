@@ -85,3 +85,39 @@ Cybersecurity threat actors differ significantly in their skills, capabilities, 
 ***
 # Attacker Motivations
 
+Primary motivations behind cyberattacks:
+- ***Data exfiltration attacks***
+    are motivated by the desire to obtain sensitive or property informaiton, such as customer data or intellectual property.
+- ***Espionage***
+    are moitvated by organizations seeking to steal secret information from other organizations. This may come in the form of nation-states attacking each other or corporate espionage.
+- ***Service disruption attacks***
+    seek to take down or interupt critical systems or netwokrs, such as banking systems or health-care networks.
+- ***Blackmail attacks***
+    seek to extort money or other concessions from victims by threating to release sensitive information or launch further attacks.
+- ***Financial gain attacks***
+    are motivated by the desire to make money through theft or fraud. Organized crime is generally moitvated by financial gain, as are other types of attacks.
+- ***Philosophical/Political belief attacks***
+    are motiavated by ideological or political reasons, such as promoting a particular cause or ideology.
+- ***Ethical attacks***
+    are motivated by a desire to expose vulnerabilities and improve security. These attacks are often carried out by security researches or ethical hackers with the permission of the organization being tested.
+- ***Revenge attacks***
+    are motivated by a desire to get even with an individual or organization by embarassing them or exacting some other form of retribution against them.
+- ***Disruption/chaos attacks***
+    are motivated by a desire to cause chaos and disrupt normal operations.
+- ***War***
+    may also be a motivation for cyberattacks. Military units and civilian groups may use hacking in an attempt to disrupt military operations and change the outcome of an armed conflict.
+
+***
+# Threat Vectors and Attack Surfaces
+
+An **attack surface** is a system, application, or service that contains a vulnerability that the attackers might exploit.
+**Threat vectors** are means that threat actors use to obtain acess to the attack surfaces.
+
+- ### Message-Based Threat Vectors
+- ### Wired Networks
+- ### Wireless Networks
+- ### Systems
+- ### Files and Images
+- ### Removable Devices
+- ### Cloud
+- ### Supply Chain
