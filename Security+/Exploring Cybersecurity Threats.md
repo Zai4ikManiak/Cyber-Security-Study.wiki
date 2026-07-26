@@ -75,14 +75,12 @@ Cybersecurity threat actors differ significantly in their skills, capabilities, 
     >
     > This phenomen is known as **shadow IT**. Shadow IT poses a risk to the organization because it puts sensitive information in the hands of vendors outside of the organization's control.
 - ### Competitors
-
-Competitors may engage in corporate espoinage designed to steal sensitive information from the organization and use it to their own business adventage. This may include theft of customer information, stealing property software, identifying confidential product development plans, or gaining access to any other information that would benefit the competitor.
-
-In some cases, competitors will use a disgruntled insider to get information from the company. They may also seek out insider information available for purchasing the company. They may also seek out insider information available for purchasing on the dark web, a shadowy anonymous network often engaging in illicit activity.
-
-These markets do not care how they get the information; their only concern is selling it. In some cases, hackers break into a network and then sell the information to a dark web market. In other cases, insiders sell confidential advertising that they wish to buy confidential data from corporate insiders. This provides a ready resource for competitors to purchase the company's information on the dark web.
-
-Your organization may want to consider other specific threat actors based on your threat models and profile, so you should not consider this a complete list. You should conduct periodic organizational threat assessments to determine what types of threat actors are most likely to target your organization, and why.
+    
+    | Description | Threat | Motivation |
+    | :--- | :--- | :--- |
+    | Competitors may engage in corporate espoinage designed to steal sensitive information from the organization and use it to their own business adventage. | Theft of customer information, stealing property software, identifying confidential product development plans, or gaining access to any other information that would benefit the competitor.<br><br> In some cases, competitors will use a disgruntled insider to get information from the company. They may also seek out insider information available for purchasing the company. They may also seek out insider information available for purchasing on the dark web, a shadowy anonymous network often engaging in illicit activity. | These markets do not care how they get the information; their only concern is selling it. In some cases, hackers break into a network and then sell the information to a dark web market. In other cases, insiders sell confidential advertising that they wish to buy confidential data from corporate insiders. This provides a ready resource for competitors to purchase the company's information on the dark web. |
+    
+    Your organization may want to consider other specific threat actors based on your threat models and profile, so you should not consider this a complete list. You should conduct periodic organizational threat assessments to determine what types of threat actors are most likely to target your organization, and why.
 
 ***
 # Attacker Motivations
