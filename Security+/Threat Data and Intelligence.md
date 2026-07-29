@@ -34,7 +34,23 @@ A number of sites maintain extensive lists of open source threat information sou
 - [Senki.org](https://www.senki.org/operators-security-toolkit/open-source-threat-intelligence-feeds/)
 - [MISP Threat Sharing project](https://www.misp-project.org/feeds/)
 - [Threatfeeds.io](https://threatfeeds.io/)
+- [VirusShare](https://virusshare.com/)
 
 In addition to open source and community threat data sources, there are many government and public sources of threat intelligence data.
+
 Government sites:
 - [U.S. Cybersecurity & Infrastructure Security Agency \(CISA\)](https://www.cisa.gov/)
+- [The U.S. Department of Defense Cyber Crime Center](https://www.dc3.mil/)
+- [The CISA's Automated Indicator Sharing \(AIS\) program](https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/automated-indicator-sharing-ais)
+
+Vendor websites:
+- [Microsoft's threat intelligence blog](https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/)
+- [Cisco Security Advisories](https://sec.cloudapps.cisco.com/security/center/publicationListing.x)
+
+> [!NOTE]
+> 
+> The *dark web* is a network run over standard Internet connections but using multiple layers of encryption to provide anonymous communication.
+> 
+> Threat intelligence teams should familiarize themselves with the dark web and include searches of dark marketplaces for credentials belonging to their organizations or its clients. The sudden appearance of credentials on dark web marketplaces likely indicates that a successful attack tool place and requires further investigation.
+
+***
