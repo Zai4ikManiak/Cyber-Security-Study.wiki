@@ -54,3 +54,69 @@ Vendor websites:
 > Threat intelligence teams should familiarize themselves with the dark web and include searches of dark marketplaces for credentials belonging to their organizations or its clients. The sudden appearance of credentials on dark web marketplaces likely indicates that a successful attack tool place and requires further investigation.
 
 ***
+# Proprietary and Closed-Source Intelligence
+
+Commercial security vendors, government organizations, and other security-centric organizations also create and make use of proprietary, or *closed-source intelligence*. They do their own information gathering and research, and they may use custom tools, analysis models, or other proprietary methods to gather, curate, and maintain their threat feeds.
+
+Commercial closed-source intelligence is often part of a service offering, which can be a compelling resource for security professionals. The sheer amount of data available via open source threat intelligence feeds can be overwhelming for many organizations. Combining through threat feeds to identify relevant threats, and then ensuring that they are both well defined and applied appropriately for the organization, can require massive amounts of effort. Validating threat data can be difficult in many cases, and once you are done making sure you have quality threat data, you still have to do something with it.
+
+*Threat maps* provide a geographical view of threat intelligence. Many security vendors offer high-level maps that provide real-time insight into the cybersecurity threat landscape.
+
+Organizations may also use threat mapping information to gain insight into the sources of attacks aimed directly at their networks. However, threat map information viewed skeptically because geographical attribution is notoriously unrelible. Attackers often relay their atacks through cloud services and other compromised networks, hiding their true geographical location from threat analysis tools.
+
+***
+# Assessing Threat Intelligence
+
+Regardless of the source of threat intelligence information, you need to assess it. A number of common factors come into play when you assess a threat intelligence source or a specific threat intelligence notification.
+
+1. ***Is it timely?***
+    A feed that is operating on delay can cause you to miss a threat, or to react after the threat is no longer relevant.
+2. ***Is the information accurate?***
+    Can you relay on what it says, and how likely is it that the asssessment is valid? Does it rely on a single source or multiple sources? How often are those sources correct?
+3. ***Is the information relevant?***
+    If it describes the wrong platform, software, or reason for the organization to be targeted, the data may be very timely, very accurate, and completely irrelevant to your organization.
+
+One way to summarize the threat intelligence assessment data is via a confidence score. Confidence scores allow organizations to filter and use threat intelligence based on how much trust they can give it. That does not mean that lower confidence information is not useful; in fact, a lot of threat intelligence starts with lower confidence score, and that score increases as the information solidifies and as additional sources of information confirm it or are able to do a full analysis. Low confidence threat information should not be completely ignored, but it also should not be relied on to make important decisions without taking the low confidence source into account.
+
+> [!NOTE]
+> 
+> Many threat feeds will include a confidence rating, along with a descriptive scale. For example:
+> 
+> - *Confirmed (90-100)*:
+>   uses independent sources or direct analysis to prove that the threat is real.
+> - *Probable (70-89)*:
+>   relies on logical inference but does not directly confirm the threat.
+> - *Possible (50-69)*:
+>   is used when some information agrees with the analysis, but the assessment is not confirmed.
+> - *Doubtful (30-49)*:
+>   is assigned when the assessment is possible but not the most likely option, or the assessment cannot be proven or disproven by the information that is available.
+> - *Improbable (2-29)*:
+>   means that the assessment is possible but is not the most logical option, or it is refused by other information that is available.
+> - *Discredited (1)*:
+>   is used when the assessment has been confirmed to be inaccurate or incorrect.
+
+***
+# Threat Indicator Management and Exchange
+
+Managing threat information at any scale requires standardization and tooling to allow the threat information to be processed and used in automated ways. Indicator management can be much easier with a defined set of terms.
+
+*Structured Threat Information eXpression (STIX)* is an XML language originally sponsored by the U.S. Department of Homeland Security.
+
+> [!TIP]
+> 
+> Using a single threat feed can leave you in the dark.
+> 
+> Many organizations leverage multiple threat feeds to get the most-up-to-date information. Thread feed combinations can also be challenging since the feeds may not use the same format, classification model, or other elements.
+
+Since its creation, STIX has been handed off to the *Organization for the Advancement of Structured Information Standards (OASIS)*, an international nonprofit consortium that maintains many other projects related to information formatting, including XML and HTML.
+
+A companion to STIX is the *Trusted Automated eXchange of Intelligence Information (TAXII)* protocol. TAXII is intended to allow cyber-threat information to be communicated at the application layer via HTTPS. TAXII is specifically designed to support STIX data exhange.
+
+More information is available via [the link](https://oasis-open.github.io/cti-documentation/).
+
+***
+# Information Sharing Organizations
+
+In addition to threat intelligence vandors and resources, threat intelligence communities have been created to share threat information. In the US, organizations known as *[Information Sharing and Analysis Centers (ISACs)](https://www.nationalisacs.org/members)* help infrastructure owners and operators share threat information and provide tools and assitance to their members.
+
+
