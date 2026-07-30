@@ -78,7 +78,7 @@ Regardless of the source of threat intelligence information, you need to assess 
 
 One way to summarize the threat intelligence assessment data is via a confidence score. Confidence scores allow organizations to filter and use threat intelligence based on how much trust they can give it. That does not mean that lower confidence information is not useful; in fact, a lot of threat intelligence starts with lower confidence score, and that score increases as the information solidifies and as additional sources of information confirm it or are able to do a full analysis. Low confidence threat information should not be completely ignored, but it also should not be relied on to make important decisions without taking the low confidence source into account.
 
-> [!NOTE]
+> [!TIP]
 > 
 > Many threat feeds will include a confidence rating, along with a descriptive scale. For example:
 > 
@@ -119,4 +119,20 @@ More information is available via [the link](https://oasis-open.github.io/cti-do
 
 In addition to threat intelligence vandors and resources, threat intelligence communities have been created to share threat information. In the US, organizations known as *[Information Sharing and Analysis Centers (ISACs)](https://www.nationalisacs.org/members)* help infrastructure owners and operators share threat information and provide tools and assitance to their members.
 
+ISACs operate on a trust model, allowing in-depth sharing of threat information for both physical and cyber threats. Most ISACs operate 24/7, providing ISAC members in their sector with incident response and threat analysis.
 
+In [addition to ISACs](https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors), there are specific U.S. agencies or department partners for each critical infrastructure area.
+
+Outside the United States, government bodies and agencies with similar responsibilities exist in many countries.
+
+***
+# Conducting Your Own Research
+
+Here are sources you might consult as you build your threat research toolkit:
+- Vendor security information websites.
+- Vulnerability and threat feeds from vendors, government agencies, and private organizations.
+- Academic journals and technical publications, such as Internet Request for Comments (RFC) documents.
+- Professional conference and local industry group meetings.
+- Social media accounts or prominent security professionals.
+
+As you reference these sources, keep a particular eye out for information on adversary *tactics, techniques, and procedures (TTPs)*. Learning more about the ways the attackers function allows you to improve your own threat intelligence program.
