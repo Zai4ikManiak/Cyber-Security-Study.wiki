@@ -16,8 +16,13 @@ Welcome to the Cyber-Security-Study wiki!
 
 - [Wazuh](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Wazuh-Infrastructure)
 
+## Zabbix
+
+- [Definitions](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Definitions)
+
 ***
 # Practical Wiki Pages
+
 
 
 ***
