@@ -31,4 +31,11 @@ A[Monitoring Server] --> B[Zabbix Proxy] --> C[Zabbix Agent]
 
 ```
 
+```mermaid
+treeView-beta
+    my-project/
+        src/
+            index.sh
+```
+
 ***
