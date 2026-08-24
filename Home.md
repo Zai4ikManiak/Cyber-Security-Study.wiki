@@ -23,6 +23,12 @@ Welcome to the Cyber-Security-Study wiki!
 ***
 # Practical Wiki Pages
 
+```mermaid
 
+flowchart LR
+
+A[Monitoring Server] --> B[Zabbix Proxy] --> C[Zabbix Agent]
+
+```
 
 ***
