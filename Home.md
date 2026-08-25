@@ -44,6 +44,7 @@ flowchart LR
 
     e1@{ curve: stepBefore }
 
+    linkStyle 0 stroke:#ff0000
 ```
 
 ***
