@@ -29,7 +29,7 @@ config:
     htmlLables: false
 ---
 flowchart LR
-    Monitor@{ shape: odd, label: "fa-solid fa-server" }
+    Monitor@{ shape: odd, label: "Monitoring Server" }
 
     Zabbix_ser@{ shape: processes, label: "- zabbix-server\n- zabbix-agent2.service" }
     Zabbix_Server@{ shape: doc, label: "Zabbix Server"}
@@ -39,7 +39,7 @@ flowchart LR
 
     Ansible_ser@{ shape: processes, label: "- Ansible Server"}
 
-    Monitor --> Zabbix_ser --> Zabbix_Server
+    Monitor <-- Zabbix_ser <-- Zabbix_Server
     Monitor --> Wazuh_ser
     Monitor --> Ansible_ser
 
