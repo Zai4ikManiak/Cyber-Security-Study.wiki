@@ -9,9 +9,7 @@ config:
 ---
 flowchart LR
 
-    %%
     %% Nodes
-    %%
 
     Monitor@{ shape: odd, label: "Monitoring Server" }
 
@@ -22,17 +20,13 @@ flowchart LR
 
     Ansible_docs@{ shape: docs, label: "- Ansible Server Docs"}
 
-    %%
     %% Graph
-    %%
 
     Zabbix_docs e1@--x Zabbix_ser e2@--> Monitor
     Wazuh_docs e1@--x Monitor
     Ansible_docs e1@--x Monitor
 
-    %%
     %% Animations
-    %%
 
     e1@{ curve: stepBefore }
     e2@{ curve: linear, animate: true}
