@@ -29,7 +29,7 @@ config:
     htmlLables: false
 ---
 flowchart LR
-    Monitor@{ shape: odd, label: "fa:fa-serve Monitoring Server" }
+    Monitor@{ shape: odd, label: "fa-solid fa-server" }
 
     Zabbix_ser@{ shape: processes, label: "- zabbix-server\n- zabbix-agent2.service" }
     Zabbix_Server@{ shape: doc, label: "Zabbix Server"}
