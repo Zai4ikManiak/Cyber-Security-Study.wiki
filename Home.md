@@ -44,4 +44,4 @@ flowchart LR
 
 ### Zabbix Server Docs
 - [Zabbix Server](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Zabbix-Server#overview)
-
+- [Zabbix HA](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Zabbix-HA)
