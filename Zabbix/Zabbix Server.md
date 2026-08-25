@@ -27,4 +27,8 @@ The default path to the configuration file depends on the operating system and Z
 - **For installation from sources**: `/usr/local/etc/zabbix_server.conf`, or as set by compile-time variables `--sysconfdir` or `--prefix`.
 - **For installation from packages**: `/etc/zabbix/zabbix_server.conf`.
 
+Check the [configuration file options](https://www.zabbix.com/documentation/current/en/manual/appendix/config/zabbix_server) for details on configuration.
+
+***
+
 
