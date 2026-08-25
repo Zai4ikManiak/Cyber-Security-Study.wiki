@@ -30,8 +30,9 @@ config:
 ---
 flowchart LR
     Monitor@{ shape: odd, label: "Monitoring Server" }
-    Zabbix@{ shape: processes, label: "Zabbix" }
-    Wazuh@{ shape: processes, label: "Wazuh" }    
+    Zabbix@{ shape: processes, label: "- Zabbix Server" }
+    Wazuh@{ shape: processes, label: "- Wazuh Server\n
+    - Wazuh Manager" }    
 
     Monitor --> Zabbix
     Monitor --> Wazuh
