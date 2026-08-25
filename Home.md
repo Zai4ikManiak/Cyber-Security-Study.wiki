@@ -38,9 +38,11 @@ flowchart LR
 
     Ansible_docs@{ shape: docs, label: "- Ansible Server Docs"}
 
-    Zabbix_docs --> Zabbix_ser --> Monitor
-    Wazuh_docs --> Monitor
-    Ansible_docs --> Monitor
+    Zabbix_docs e1@--x Zabbix_ser --> Monitor
+    Wazuh_docs e1@--x Monitor
+    Ansible_docs e1@--x Monitor
+
+    e1@{ curve: linear }
 
 ```
 
