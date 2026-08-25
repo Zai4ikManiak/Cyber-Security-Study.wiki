@@ -28,6 +28,7 @@ Welcome to the Cyber-Security-Study wiki!
 config:
     htmlLables: false
 ---
+%%{init: { "theme": "base", "themeVariables": { "primaryColor": "#ffcc00", "primaryTextColor": "#000000" } }}%%
 flowchart LR
     Monitor@{ shape: odd, label: "Monitoring Server" }
 
