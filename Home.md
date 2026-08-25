@@ -40,8 +40,8 @@ flowchart LR
     Ansible_ser@{ shape: processes, label: "- Ansible Server"}
 
     Zabbix_Server --> Zabbix_ser --> Monitor
-    Monitor --> Wazuh_ser
-    Monitor --> Ansible_ser
+    Wazuh_ser --> Monitor
+    Ansible_ser --> Monitor
 
 ```
 
