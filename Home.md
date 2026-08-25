@@ -8,22 +8,34 @@ config:
     htmlLables: false
 ---
 flowchart LR
+
+    %%
+    %% Nodes
+    %%
+
     Monitor@{ shape: odd, label: "Monitoring Server" }
 
-    Zabbix_docs@{ shape: docs, label: "Zabbix Server Docs."}
+    Zabbix_docs@{ shape: docs, label: <a href='https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki#zabbix'>Zabbix Docs</a>}
     Zabbix_ser@{ shape: processes, label: "- zabbix-server\n- zabbix-agent2.service" }
 
     Wazuh_docs@{ shape: docs, label: "Wazuh Server Docs."}
 
     Ansible_docs@{ shape: docs, label: "- Ansible Server Docs"}
 
+    %%
+    %% Graph
+    %%
+
     Zabbix_docs e1@--x Zabbix_ser e2@--> Monitor
     Wazuh_docs e1@--x Monitor
     Ansible_docs e1@--x Monitor
 
+    %%
+    %% Animations
+    %%
+
     e1@{ curve: stepBefore }
     e2@{ curve: linear, animate: true}
-
 ```
 
 ***
