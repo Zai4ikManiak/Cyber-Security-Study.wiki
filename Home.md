@@ -43,7 +43,7 @@ flowchart LR
     Ansible_docs e1@--x Monitor
 
     e1@{ curve: stepBefore }
-    e2@{ curve: stepBefore, animate: true}
+    e2@{ curve: linear, animate: true}
 
 ```
 
