@@ -38,13 +38,13 @@ flowchart LR
 
     Ansible_docs@{ shape: docs, label: "- Ansible Server Docs"}
 
-    Zabbix_docs e1@--x Zabbix_ser --> Monitor
+    Zabbix_docs e1@--x Zabbix_ser e2@--> Monitor
     Wazuh_docs e1@--x Monitor
     Ansible_docs e1@--x Monitor
 
     e1@{ curve: stepBefore }
+    e2@{ curve: stepBefore, animate: true}
 
-    linkStyle 0 stroke:#ff0000
 ```
 
 ***
