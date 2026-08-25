@@ -42,7 +42,7 @@ flowchart LR
     Wazuh_docs e1@--x Monitor
     Ansible_docs e1@--x Monitor
 
-    e1@{ curve: linear }
+    e1@{ curve: monotoneY }
 
 ```
 
