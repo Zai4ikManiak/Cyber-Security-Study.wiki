@@ -40,7 +40,7 @@ flowchart LR
 ## Zabbix
 
 ### Zabbix Docs
-- [Definitions](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Definitions)
+- [Definitions](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Zabbix-Definitions)
 
 ### Zabbix Server Docs
 - [Zabbix Server](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Zabbix-Server#overview)
