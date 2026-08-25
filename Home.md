@@ -31,17 +31,16 @@ config:
 flowchart LR
     Monitor@{ shape: odd, label: "Monitoring Server" }
 
+    Zabbix_docs@{ shape: docs, label: "Zabbix Server Docs."}
     Zabbix_ser@{ shape: processes, label: "- zabbix-server\n- zabbix-agent2.service" }
-    Zabbix_Server@{ shape: doc, label: "Zabbix Server"}
 
-    Wazuh_ser@{ shape: processes, label: "- Wazuh Server
-    - Wazuh Manager" }
+    Wazuh_docs@{ shape: docs, label: "Wazuh Server Docs."}
 
-    Ansible_ser@{ shape: processes, label: "- Ansible Server"}
+    Ansible_docs@{ shape: docs, label: "- Ansible Server Docs"}
 
-    Zabbix_Server --> Zabbix_ser --> Monitor
-    Wazuh_ser --> Monitor
-    Ansible_ser --> Monitor
+    Zabbix_docs --> Zabbix_ser --> Monitor
+    Wazuh_docs --> Monitor
+    Ansible_docs --> Monitor
 
 ```
 
