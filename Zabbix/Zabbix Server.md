@@ -31,4 +31,25 @@ Check the [configuration file options](https://www.zabbix.com/documentation/curr
 
 ***
 
+# History syncer transaction statistics
 
+The history syncer process title displays detailed statistics about history syncer transactions:
+
+```
+205182 ?        S      0:00  zabbix_server: history syncer #2 [processed 0 values, 0+0 triggers in 0.000021 (0.000000,0.000000,0.000000,0.000000,0.000000) sec, idle 1 sec]
+205183 ?        S      0:00  zabbix_server: history syncer #3 [processed 18 values, 7+0 triggers in 0.002612 (0.001108,0.000000,0.000000,0.001208,0.000014) sec, idle 1 sec]
+205184 ?        S      0:00  zabbix_server: history syncer #4 [processed 0 values, 0+0 triggers in 0.000027 (0.000000,0.000000,0.000000,0.000000,0.000000) sec, idle 1 sec]
+```
+
+In "A+B triggers":
+
+- A - triggers processed because of history values;
+- B - triggers processed because of timers.
+
+The timings, in `processed...in N (<timings>) sec`, are:
+
+- Time spent writing item values into database;
+- Time spent updating item data (state, errors, host inventory, etc);
+- Time spent flushing trends to database;
+- Time spent calculating triggers;
+- Time spent processing events and actions.
