@@ -24,10 +24,17 @@ Welcome to the Cyber-Security-Study wiki!
 # Practical Wiki Pages
 
 ```mermaid
-
+---
+config:
+    htmlLables: false
+---
 flowchart LR
+    Monitor@{ shape: odd, label: "Monitoring Server" }
+    Zabbix@{ shape: processes, label: "Zabbix" }
+    Wazuh@{ shape: processes, label: "Wazuh" }    
 
-A[Monitoring Server] --> B[Zabbix Proxy] --> C[Zabbix Agent]
+    Monitor --> Zabbix
+    Monitor --> Wazuh
 
 ```
 
