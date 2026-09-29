@@ -37,6 +37,11 @@ flowchart LR
 
 # Theoretical Wiki Pages
 
+## Google Cybersecurity
+
+- [Cybersecurity Terminology](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Cybersecurity-Terminology)
+- [Transferable and Technical cybersecurity Skills](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Transferable-and-technical-cybersecurity-skills)
+
 ## Zabbix
 
 ### Zabbix Docs
