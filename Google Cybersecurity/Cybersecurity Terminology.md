@@ -29,7 +29,12 @@ Safeguards designed to reduce specific security risks. They are used with securi
 
 An organization's ability to manage its defense of critical assets and data and react to change. A strong security posture leads to lower risk for the organization.
 
---- 
+---
+### Threat
+
+Any circumstances or event that can negatively impact assets.
+
+---
 ### Threat actor
 
 Or malicious  attacker, is any person or group who presents a security risk. This risc can relate to computers, applications, networks, and data.
@@ -37,7 +42,7 @@ Or malicious  attacker, is any person or group who presents a security risk. Thi
 --- 
 ### Intrenal threat
 
-Can be a current or former employee, an external vendor, or a trusted partner who poses a security risk.
+A current or former employee, external vendor, or trusted partner who poses a security risk
 
 ---
 ### Network security
@@ -47,7 +52,7 @@ The practice of keeping an organization's network infrastructure secure from una
 ---
 ### Cloud security
 
-The process of ensuring that assets stored in the cloud are properly configured, or set up correctly, and access to those assets is limited to authorized users. The cloud is a network made up of a collocation of servers or computers that store resources and data in remote physical locations known as data centers that can be accessed via the Internet. Cloud security is a growing subfield of cybersecurity that specifically focuses on the protection of data, application, and infrastructure in the cloud.
+The process of ensuring that assets stored in the cloud are properly configured and access to those assets is limited to authorized users.
 
 ---
 ### Programming
@@ -57,3 +62,13 @@ These tasks can include:
 - Automation or repetitive tasks.
 - Reviewing web traffic.
 - Alerting suspicious activity.
+
+---
+### Personally Identifiable Information (PII)
+
+Any information used to infer an individual's identity.
+
+---
+### Sensitive Personally Identifiable Information (SPII)
+
+A specific type of PII that falls under stricter handling guidelines.
