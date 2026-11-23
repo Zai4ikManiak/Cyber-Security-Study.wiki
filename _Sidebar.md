@@ -1,5 +1,7 @@
 ### Monitoring System
 
-* Topology
+* [Topology](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/Monitoring-System)
 * Technologies
-  * Zabbix
+  * SEIM ( Wazzuh )
+
+***
