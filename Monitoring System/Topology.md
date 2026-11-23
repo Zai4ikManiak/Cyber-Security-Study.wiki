@@ -1,3 +1,3 @@
 # Network Topology For Monitoring Local Servers/VMs
 
-![Network Topology](Monitoring Topology for Hypervisors.png)
+![Netwokr Topology](pictures/Monitoring\ Topology\ for\ Hypervisors.png)
