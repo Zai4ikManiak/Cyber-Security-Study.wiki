@@ -2,6 +2,7 @@
 
 ![Network Topology](assets/Monitoring-Topology.png)
 
+***
 
 The above topology is a base conecpt that splits the traffic between 3 main components:
 * **Internet**
