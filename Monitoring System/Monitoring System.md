@@ -1,6 +1,6 @@
 # Network Topology For Monitoring Local Servers/VMs
 
-![Network Topology](../assets/Monitoring\Monitoring%20Topology.png)
+![Network Topology](../assets/Monitoring-Topology.png)
 
 
 The above topology is a base conecpt that splits the traffic between 3 main components:
