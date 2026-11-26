@@ -1,4 +1,4 @@
-[Main Page](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki)
+[**\[Main Page\]**](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki)
 
 ### Monitoring System
 
