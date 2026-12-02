@@ -1,19 +1,11 @@
 ## What are Chains ?
 
-As in {ip, ip6}\_tables, chains are containers that store the rules.
+Chains are containers that hold rules within an nftables table. They determine how rules are organized and processed.
 
-There are 2 types of chains:
-- **Basic chains**:
-Base chains are directly attached to Netfilter hooks, allowing them to process packets as they flow through the network stack.</br>
-**Characteristics**:</br>
-    - <ins>Processing</ins>: They evaluate packets directly and can accept or drop them based on defined rules.
-    - <ins>Hooks</ins>: Must be linked to specific hooks such as input, output, or forward.
-    - <ins>Priority</ins>: Each base chain has a priority that determines the order of processing among multiple chains at the same hook.
-- **Regular chains**:
-</br>Regular chains are not attached to any Netfilter hooks and do not process packets directly. Instead, they are called from base chains.</br>
-**Characteristics**:</br>
-    - <ins>Usage</ins>: Primarily used for organizing rules and can be invoked using jump or goto commands from base chains.
-    - <ins>No Direct Processing</ins>: They do not see packets unless called by a base chain.
+There are two types of chains:
+
+* **Base chains**: Connected to the Netfilter packet-processing infrastructure. They define the chain type, priority, and optional default policy.
+* **Regular chains**: Used to organize rules into reusable logical sections. They are invoked from other chains using jump or goto statements.
 
 ## Syntax
 
@@ -31,58 +23,61 @@ nft -i
 add chain [<family>] <table_name> <chain_name> { type <type> hook <hook> [device <device>] priority <priority> ; [policy <policy> ;] [comment <comment> ;] }
 ```
 
-### Base Chain Types
+### Base chain parameters
 
-| Chain Types | Description | Supported Families | 
-| :---: | :--- | :--- |
-| `filter` | Used to filter packets. | `ip`</br>`ip6`</br>`inet` |
-| `route` | Used to reroute packets if any relevant IP header field or the packet mark is modified.</br></br>If you are familiar with *iptables*, this chain type provides equivalent semantics to the *mangle* table but only for *output* hook (for other hooks use type *filter* instead).| `ip`</br>`ip6`</br>`inet` |
-| `nat` | Used to perform Networking Address Translation (NAT).</br></br>Only the first packet of a given flow hits this chain; subsequent packets bypass it.</br>Therefore, never use this chain for filtering. | `ip`</br>`ip6`</br>`inet` |
+| Parameter | Description |
+|---|---|
+| `type` | Defines the purpose of the chain. |
+| `hook` | Connects the chain to a Netfilter processing point. |
+| `device` | Specifies the network interface associated with the chain, where required. |
+| `priority` | Determines the execution order relative to other base chains and Netfilter operations. |
+| `policy` | Defines the default verdict for packets reaching the end of the chain. |
+| `comment` | Adds a descriptive comment to the chain. |
 
-### Base Chain Hooks
+## Base Chain Types
 
-| Hooks | Description |
-| :---: | :--- |
-| `ingress` | Sees packets immediately after they are passed up from the NIC driver, before even prerouting.</br></br>An alternative to `tc` |
-| `prerouting` | Sees all incoming packets, before any routing decision has been made.</br></br>Packets may be addressed to the local or remote systems. |
-| `input` | Sees incoming that are addressed to and have now been routed to the local system and processes running there. |
-| `forward` | Sees incoming packets that are not addressed to the local system. |
-| `output` | Sees packets that originated from processes in the local machine. |
-| `postrouting` | Sees all packets after routing, just before they leave the local system. |
+The chain type determines the purpose and processing behavior of a base chain.
 
-### Base Chain Priority
+| Type | Description |
+|---|---|
+| `filter` | General-purpose packet filtering. |
+| `route` | Used for locally generated packets when changes to relevant packet fields require route re-evaluation. |
+| `nat` | Performs Network Address Translation (NAT) using connection tracking. |
 
-Each nftables base chain is assigned a [priority](https://wiki.nftables.org/wiki-nftables/index.php/Netfilter_hooks#Priority_within_hook:~:text=Priority%20within%20hook) that defines its ordering among other base chains flowtables, and Netfilter internal operations at the same hook.
+**Note:** The availability of chain types depends on the nftables family and supported kernel functionality.
 
-> [!NOTE]
-> If a packet is accepted and there is another chain, bearing the same hook type and with a later priority, then the packet will subsequently traverse this other chain. Hence, an accept verdict - be it by way of a rule or the default chain policy - isn't necessarily final. However, the same is not true of packets that are subjected to a drop verdict. Instead, drops take immediate effect, with no further rules or chains being evaluated.
+NAT chains process the first packet of a connection to establish the NAT mapping. Subsequent packets use the established connection-tracking information. NAT chains should not be used for general packet filtering.
 
-### Base Chain Policy
+## Base Chain Priority
 
-This is the default verdict that will be applied to packets reaching the end of the chain (i.e., no more rule to be evaluated against).
+Priority determines the execution order of base chains and their position relative to other Netfilter operations.
 
-Currently there are 2 policies:
-- **accept** verdict:</br>the packets will keep traversing the network stack (default).</br>
-- **drop** verdict:</br>the packet is discarded if the packet reaches the end of the base chain.
+- Lower numerical values are processed first.
+- Higher numerical values are processed later.
+- Multiple base chains can share the same priority, although their relative execution order is not guaranteed.
 
-> [!NOTE]
-> If no policy is explicitly selected, the default policy **accept** will be used.
+An `accept` verdict does not necessarily terminate packet processing. Another base chain may still process and drop the packet.
 
-### Regular Chains
+A `drop` verdict immediately terminates packet processing for that packet.
 
-Regular Chains can be added using the below syntax:
+## Base Chain Policy
 
-```bash
-nft add chain [family] <table_name> <chain_name> [comment <comment>]
-```
+The policy defines the default verdict applied when a packet reaches the end of a base chain without matching a rule that produces another verdict.
 
-The chain name is an arbitrary string, with arbitrary case.
+| Policy | Description |
+|---|---|
+| `accept` | Allows the packet to continue through the network stack. |
+| `drop` | Discards the packet. |
 
-> [!NOTE]
-> No hook keyword is included when adding a regular chain. Because it is not attached to a Netfilter hook, by itself a regular chain does not see any traffic.
-> 
-> But one or more base chains can include rules that jump or goto this chain - following which, the regular chain processes packets in exctly the same way as the calling base chain.
+If no policy is explicitly specified, `accept` is used by default.
 
-There are several mechanism that allow moving between chains in Verdict Maps.
+## Regular Chains
 
----
+Regular chains are not connected directly to Netfilter processing points. They are invoked from other chains and help organize rules into reusable logical sections.
+
+Two statements can be used to transfer packet processing to another chain:
+
+| Statement | Description |
+|---|---|
+| `jump` | Transfers processing to the specified chain. When that chain finishes, processing returns to the rule following the `jump` statement. |
+| `goto` | Transfers processing to the specified chain without returning to the next rule in the calling chain when the target chain finishes. |
