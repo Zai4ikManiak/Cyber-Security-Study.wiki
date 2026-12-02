@@ -10,5 +10,5 @@
 
 ### Firewall Systems
 
-* NFTables
+* [NFTables](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/nftables#what-is-nftables-)
 
