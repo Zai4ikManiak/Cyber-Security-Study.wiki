@@ -14,5 +14,5 @@
     * [Families](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/nft-Families)
         * [Tables](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/nft-Tables)
             * [Chains](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/nft-Chains)
-            * Hooks
+            * [Hooks](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/nft-Hooks)
                 * Rules
