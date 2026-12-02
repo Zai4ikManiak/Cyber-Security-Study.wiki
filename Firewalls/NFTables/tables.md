@@ -1,8 +1,8 @@
 ## What is a table?
 
-Tables are the top-level containers within an nftables ruleset
+Tables are the top-level containers within an nftables ruleset. They provide a way to organize and manage chains, sets, maps, flowtables, and other stateful objects.
 
-Each table belongs to exactly one family. So your ruleset requires at least one table for each family you want to filter.
+Each table belongs to exactly one address family, which determines the type of network traffic it can process. Multiple tables can exist within the same family, each serving a different organizational purpose.
 
 ## Basic Syntax:
 
