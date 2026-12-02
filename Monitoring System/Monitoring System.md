@@ -4,7 +4,7 @@
 
 ---
 
-The above topology is a base conecpt that splits the traffic between 3 main components:
+The above topologi's base conecpt is to split the traffic between 3 main components:
 * **Internet**
     No filtering is applied to clean traffic.
 * **IDS**

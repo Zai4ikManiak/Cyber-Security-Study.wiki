@@ -7,3 +7,8 @@
   * SEIM ( Wazzuh )
 
 ***
+
+### Firewall Systems
+
+* NFTables
+
