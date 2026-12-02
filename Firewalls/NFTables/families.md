@@ -1,16 +1,26 @@
-# What is a family ?
+# nftables Families
 
-It can be considered as an abstractisation of multiple network levels. 
+## What is a family?
 
-You are already familiar with some levels, as `iptables` and `ip6tables` operates on L4 and L3, `arptables` see traffic befor any L3 handling is done by the kernel, etc. nftables uses families to operate with such traffic.
+In nftables, a family defines the type of network traffic that a table is responsible for processing. It determines which network protocols and packet types can be handled by the rules within that table.
 
-# Current nftables families:
+Unlike the legacy iptables framework, which uses separate utilities for different protocol families, nftables provides a unified command-line interface (`nft`) for managing all supported families.
 
-| Family | Description | Equivalent tool |
-| :---: | :--- | :--- |
-| `ip` | Tables of this family see IPv4 traffic/packets. | `iptables` is the legacy x\_tables equivalent. |
-| `ip6` | Tables of this family see IPv6 traffic/packets. | `ip6tables` is the legacy x\_tables equivalent. |
-| `inet` | Tables of this family see both IPv4 and IPv6 traffic/packets, simplifying dual stack support.</br></br>Rules for L4 do not affect simultaneously both IPv4 and IPv6 packets. Rules for both L3 protocols affect both.</br></br>Use `meta l4proto` to match on the L4 protocol, regardless of whether is IPv4 or IPv6.| |
-| `arp` | Tables of this family see ARP-level traffic befor any L3 handling is done by the kernel. | `arptables` is the legacy x\_tables equivalent. |
-| `bridge` | Tables of this family see traffic/packets traversing bridges (i.e. switching). No assumptions are made about L3 protocols.</br></br>Note that there is no `nf_conntrack` integration for the nftables bridge family. | `ebtables` is the legacy x\_tables equivalent. |
-| `netdev` | Used to create base chains attached to a **single network interface**.</br></br> Such base chains see **all network traffic on the specified interface**, with no assumptions about L2 or L3 protocols. Therefore ARP traffic can be filtered from here.</br></br>The principal use for this family is for base chains using the [ingress hook](https://wiki.nftables.org/wiki-nftables/index.php/Netfilter_hooks). | |
+## Available families
+
+| Family | Traffic handled | Legacy equivalent | Description |
+|---|---|---|---|
+| `ip` | IPv4 | `iptables` | Processes IPv4 packets. |
+| `ip6` | IPv6 | `ip6tables` | Processes IPv6 packets. |
+| `inet` | IPv4 and IPv6 | None | Allows both IP versions to be handled within the same table, reducing duplicated firewall rules. Protocol-specific matching is also supported. |
+| `arp` | IPv4 ARP | `arptables` | Handles ARP packets used to resolve IPv4 addresses into link-layer addresses. |
+| `bridge` | Ethernet frames | `ebtables` | Handles traffic traversing Linux bridge devices, independently of the Layer 3 protocol carried by the frames. Supports connection tracking integration on Linux kernel 5.3 and newer. |
+| `netdev` | Interface-level traffic | None | Provides filtering at individual network interfaces, independently of specific Layer 2 or Layer 3 protocols. |
+
+### Additional information
+
+**inet family**
+
+The `inet` family supports protocol-specific matching when rules need to distinguish between IPv4 and IPv6 traffic. The `meta l4proto` expression identifies transport-layer protocols independently of the underlying IP version, including when IPv6 extension headers are present.
+
+**Note:** Feature availability may depend on the Linux kernel and nftables userspace versions.
