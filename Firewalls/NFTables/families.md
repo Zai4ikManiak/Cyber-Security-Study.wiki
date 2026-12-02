@@ -17,6 +17,7 @@ Unlike the legacy iptables framework, which uses separate utilities for differen
 | `bridge` | Ethernet frames | `ebtables` | Handles traffic traversing Linux bridge devices, independently of the Layer 3 protocol carried by the frames. Supports connection tracking integration on Linux kernel 5.3 and newer. |
 | `netdev` | Interface-level traffic | None | Provides filtering at individual network interfaces, independently of specific Layer 2 or Layer 3 protocols. |
 
+***
 ### Additional information
 
 **inet family**
