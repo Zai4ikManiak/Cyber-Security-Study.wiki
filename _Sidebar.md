@@ -15,3 +15,4 @@
         * [Tables](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki/tables#what-is-a-table)
             * Hooks
             * Chains
+                * Rules
