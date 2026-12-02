@@ -24,4 +24,5 @@ Unlike the legacy iptables framework, which uses separate utilities for differen
 
 The `inet` family supports protocol-specific matching when rules need to distinguish between IPv4 and IPv6 traffic. The `meta l4proto` expression identifies transport-layer protocols independently of the underlying IP version, including when IPv6 extension headers are present.
 
-**Note:** Feature availability may depend on the Linux kernel and nftables userspace versions.
+> [!NOTE]
+>  Feature availability may depend on the Linux kernel and nftables userspace versions.
