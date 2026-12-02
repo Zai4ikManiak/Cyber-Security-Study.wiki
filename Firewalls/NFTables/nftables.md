@@ -1,12 +1,13 @@
 # What is `nftables` ?
 
-NFTables is an open source, kernel packet classification framework, that came in replacement for legacy x\_tables infrastructure, presenting a more elegant way of filtering the network traffic.
+NFTables is an open-source packet filtering and classification framework within the Linux kernel's Netfilter subsystem. 
+It was introduced as a replacement for the legacy Netfilter frameworks, providing a unified and more flexible approach to network traffic filtering.
 
-Some key features why nftables could replace the default x\_tables formats:
+Some key features that make nftables a replacement for legacy Netfilter tools:
 
-- **Tables and chains are fully configurable**, meaning no default pre-defined tables or chains are presented.
-- **A single nftables rule can take multiple actions**, making the filtering more precise. However, do note that a verdict statment by its nature ends the rule.
-- **No built-in counter per chain and rule**, by defualt. It is optional.
-- **Simplified dual stack IPv4/IPv6 administration**, making posible to write one rule for both stacks, and avoid duplication and inconsistencies.
-- **Faster packet classification** through enganced generic set and map infrastructure.
-
+- **Unified framework:** Replaces the separate `iptables`, `ip6tables`, `arptables`, and `ebtables` rule-management interfaces.
+- **Flexible configuration:** Tables and chains are fully configurable, without predefined tables or chains.
+- **Multiple actions:** A single rule can contain multiple expressions and statements. A terminating verdict ends rule evaluation.
+- **Optional counters:** Counters are not enabled by default for every rule and can be configured when needed.
+- **Dual-stack support:** The `inet` family allows IPv4 and IPv6 traffic to be managed within the same table and ruleset.
+- **Improved sets and maps:** Native set and map infrastructure allows efficient matching against collections of addresses, ports, and other values.
